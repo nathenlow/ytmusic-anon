@@ -1,0 +1,16 @@
+{
+  "type": "music",
+  "domain": "ytmusic_anon",
+  "stage": "experimental",
+  "name": "YouTube Music (Anonymous)",
+  "description": "Search and stream YouTube Music without an account, using ytmusicapi and yt-dlp. Unofficial.",
+  "codeowners": [],
+  "provides": ["artist", "album", "track", "playlist"],
+  "credits": [
+    "[ytmusicapi](https://github.com/sigma67/ytmusicapi)",
+    "[yt-dlp](https://github.com/yt-dlp/yt-dlp)"
+  ],
+  "requirements": ["ytmusicapi==1.12.3", "yt-dlp"],
+  "documentation": "https://github.com/nathenlow/ytmusic-anon",
+  "multi_instance": false
+}
